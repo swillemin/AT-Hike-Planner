@@ -1,0 +1,15 @@
+.streamlit/secrets.toml
+
+.venv/
+__pycache__/
+.spyderproject/
+saved_itinerary.json
+*.json
+archive/app v2.py
+archive/app v3.py
+archive/app v4.py
+Appalachian_National_Scenic_Trail.geojson
+setup_secrets.py
+Build_AT_parquet.py
+Build_at_trailheads_parquet.py
+Build_shelters_parquet.py
