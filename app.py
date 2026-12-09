@@ -576,10 +576,17 @@ if not plot_df.empty:
 
     fig.update_layout(
         height=430,
-        margin=dict(l=20, r=20, t=45, b=20),
+        margin=dict(l=15, r=15, t=45, b=85),
         xaxis=xaxis_cfg,
         yaxis=dict(title="Elevation (ft)", showgrid=True, gridcolor="rgba(0,0,0,0.08)"),
         hovermode="x unified",
+        legend=dict(
+            orientation="h",
+            yanchor="top",
+            y=-0.22,
+            xanchor="center",
+            x=0.5,
+        ),
     )
     st.plotly_chart(fig, use_container_width=True)
 
